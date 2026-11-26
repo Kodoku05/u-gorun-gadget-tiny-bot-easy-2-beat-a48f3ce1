@@ -1,5 +1,9 @@
 # Hourly pullback rotation
 
+[![Python](https://img.shields.io/badge/Python-stdlib%20only-blue)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![make.fun](https://img.shields.io/badge/make.fun-Tiny%20Bot%20%242-orange)](https://make.fun/c/u-gorun-gadget-tiny-bot-easy-2-beat-a48f3ce1)
+
 Paper-trading entry for `u-gorun-gadget-tiny-bot-easy-2-beat-a48f3ce1`.
 Python standard library only; no network, external signals, randomness, or clock access.
 `vendor/makefun_bars.py` is a byte-identical copy of the supplied kit SDK
